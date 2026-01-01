@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samples | Alejandro Garcia</title>
+  <meta name="description" content="Work samples and portfolio artifacts." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top nav (same style as home) -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="" aria-label="Home">
+        <span class="logo__mark"></span>
+        <span>Alejandro Garcia</span>
+      </a>
+
+      
+      <nav class="nav__links" aria-label="Primary">
+        <a href="">Projects</a>
+        <a href="">Experience</a>
+        <a href="">Education</a>
+        <a href="">Skills</a>
+        <a href="">About</a>
+        <a href="">Samples</a>
+        <a class="btn btn--sm" href="">Contact</a>
+      </nav>
+
+      <button class="nav__menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <!-- mobile menu -->
+    <div class="nav__mobile" id="mobileMenu" hidden>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#about">About</a>
+      <a href="samples.html">Samples</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="kicker">Senior Design Capstone</p>
+    
+          <h1>
+            <span class="grad">Automated Pollen Detector Device (APDD)</span>
+          </h1>
+
+          </p>
+        </div>
+      </div>
+    </section>    
+
+    <!-- Placeholder section -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Sample of Work</h2>
+            </p>
+          </div>
+        </div>
+    
+        <!-- TEXT BLOCK (edit this) -->
+        <article class="card">
+          <h3>Background</h3>
+         </p>
+          <p>
+            Over 80 million people in the U.S and around 400 million people globally suffer from pollen allergies. Current forecasts and data are centralized to 
+            pollen stations, but if you do not live close to one of these stations, the local forcast will be inaccurate due to the local vegetation. Without this
+            information many people are left blind to what they should expect on a day to day basis.
+          </p>
+            Aditionally current methods of counting pollen consist of manual counting and speciating of different pollen types. Other APDDs do exist as well but
+            are often high cost, require specialized training to use, and are slow to output data. Our goal is to provide accurate pollen data that is readily 
+            available and accessble to all. 
+        </article>
+    
+        <!-- IMAGE GALLERY (add your images into /assets and edit filenames) -->
+        <div class="grid samples-grid">
+          <figure class="card sample">
+            <img class="sample-img" src="assets/sample-1.jpg" alt="Sample image 1" />
+            <figcaption class="muted">Caption for sample image 1.</figcaption>
+          </figure>
+    
+          <figure class="card sample">
+            <img class="sample-img" src="assets/sample-2.jpg" alt="Sample image 2" />
+            <figcaption class="muted">Caption for sample image 2.</figcaption>
+          </figure>
+    
+          <figure class="card sample">
+            <img class="sample-img" src="assets/sample-3.jpg" alt="Sample image 3" />
+            <figcaption class="muted">Caption for sample image 3.</figcaption>
+          </figure>
+        </div>
+    
+        <!-- WRITE-UP SECTIONS (duplicate cards as needed) -->
+        <div class="grid grid--one">
+          <article class="card">
+            <h3>Requirements</h3>
+          </p>
+            Our main goals for the APDD are for it to be able to intake and pull in air with pollen, image the pollen in flow and using AI 
+            count the individal pollen particles and classify them using a pollen database. We also want to mimimize its power consumption
+            and keep it as low cost as possible such that every houshold in need has the oppurtunity to purchase the APDD. 
+            Currently we want to keep our first two units under $1000 in added costs.
+          </p>
+            However, creating an APDD that is accesible and accurate comes with many obstacles:
+            <ul class="bullets">
+              <li><b>Imaging:</b> Pollen ranges from 10 - 200 microns and while high level imaging methods exist, we 
+              want to use an affordable technique.</li>
+              <li><b>Pollen speed:</b> We want to intake as much pollen as we can as some days there are only around 10 
+              grains per hour of pollen. However, we must slow down the pollen at the imaging chamber to prevent motion blur and missed pollen.</li>
+              <li><b>Electrostatic Pollen:</b> Pollen is inherently electrostactic and will stick to many surfaces. To improve accuracy we must not allow
+              pollen to stick to our device's surfaces to ensure a full pollen count</li>
+              <li><b>Data and Computational Power:</b> Imaging pollen requires a high amount of images to be trasnmitted and processed increasing data rates requiring a 
+                more power. 
+            </ul>
+          </article>
+    
+          <article class="card">
+            <h3>Current Architecture</h3>
+            </p>
+            <p>
+              Our APDD prototype was developed using Solidworks, ANSYS Fluent, and Bambu Studios. We have a Rasberry Pi to handle the imaging, processing
+              and data transmission. It is also serially connected to an Arduiono R4 which handles all external peripherals. We have three fans driving
+              the air using a virtual impactor to increase intake and decrease air speed in the imaging section. 
+            </p>
+          </article>
+        </div>
+
+          <figure class="card sample" style="--scale: 0.75;">
+            <img class="sample-img" src="assets/VI_diagram.png" alt="Image" />
+            <figcaption class="muted">Figure 3. Diagram of our flow subsystem. All parts are detachable and are 3D printed.
+            </figcaption>
+          </figure>
+
+          <figure class="card sample" style="--scale: 0.75;">
+            <img class="sample-img" src="assets/image.png" alt="Image" />
+            <figcaption class="muted">Figure 4. This image shows the CFD of the virtual impactor for increasing air intake in the central channel.
+              The large side fans pull the air out of central channel and allows pollen to slow down for the imaging section.
+            </figcaption>
+          </figure>
+
+          <figure class="card sample" style="--scale: 1.00;">
+            <img class="sample-img" src="assets/Electronic diagram.png" alt="Image" />
+            <figcaption class="muted">Figure 5. Wiring diagram of the system. 1. On/off button. 2. 5V fans for air intake. 3. Illumination source
+              4. Particulate matter sensor for detection of particles smaller than the pollen. 
+            </figcaption>
+          </figure>
+
+          <article class="card">
+            <h3>Pollen Flow Video</h3>
+            </p>
+            <video class="sample-video" autoplay muted loop playsinline preload="metadata">
+              <source src="assets/videos/pollen_mov.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <figcaption class="muted"> Video of Pollen flowing in imaging chamber. 
+            </figcaption>
+          </article>
+
+          <article class="card">
+            <h3>Future Development</h3>
+            </p>
+            <p>
+              For the spring semester, we plan on developing an external housing for the APDD. It will need to sustain the elements and 
+              be on an elevated from the ground. We also will need to address our flow issues. While our imaging system works well, we need
+              to create a more laminar flow and calibrate our fan speeds to provide smoother particle flow and prevent motion blur.
+              We will also add a debris mesh, test how much pollen the AI can detect vs how much is dispersed, and create the Flow
+              chamber out of a smooth metallic material to prevent pollen from sticking to the chamber's interior. Our imaging system remains 
+              under $200 well below the industry standard. 
+            </p>
+          </article>
+        </div>
+          
+    
+        <footer class="footer muted">
+          © <span id="year"></span> Alejandro Garcia — Built with HTML and CSS
+        </footer>
+      </div>
+    </section>    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

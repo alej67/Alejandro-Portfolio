@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alejandro Garcia | Engineering Portfolio</title>
+  <meta name="description" content="Mechanical Engineering & Computer Science portfolio — projects, experience, and contact." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top nav -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#top" aria-label="Home">
+        <span class="logo__mark"></span>
+        <span>Alejandro Garcia</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="samples.html">Samples</a>
+        <a class="btn btn--sm" href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav__menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <!-- mobile menu -->
+    <div class="nav__mobile" id="mobileMenu" hidden>
+      <a href="samples.html">Samples</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="kicker">Mechanical Engineering & Computer Science — Johns Hopkins</p>
+
+          <h1>
+            I build practical systems—
+            <span class="grad">devices, simulations, and workflows</span>.
+          </h1>
+
+          <p class="sub">
+            Committed, driven, and emerging mechanical engineer from western Colorado, focused on biotech/medical devices
+            (and open to the many paths this field brings).
+          </p>
+
+          <div class="hero__cta">
+            <!-- Put your resume at /assets/resume.pdf -->
+            <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a class="btn btn--ghost" href="#projects">View Projects</a>
+          </div>
+
+          <div class="hero__meta">
+            <a href="mailto:malejandrogarcia34@gmail.com">malejandrogarcia34@gmail.com</a>
+            <span class="dot">•</span>
+            <a href="https://www.linkedin.com/in/alej-garci94/" target="_blank" rel="noopener">LinkedIn</a>
+            <span class="dot">•</span>
+            <!-- Replace with your GitHub -->
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <div class="stat__num">Dean’s List</div>
+              <div class="stat__label">Honors</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">English</div>
+              <div class="stat__label">Native/Bilingual</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">Spanish</div>
+              <div class="stat__label">Professional</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel__top">
+            <h2 class="panel__title">Highlights</h2>
+            <p class="panel__sub">What I’m working on and where I add value.</p>
+          </div>
+
+          <ul class="panel__list">
+            <li>
+              <span class="badge">Research</span>
+              Cellular Potts Model in MATLAB to simulate convergent extension
+            </li>
+            <li>
+              <span class="badge">Assistive Tech</span>
+              Converting a standard tricycle into an electronic tricycle (CP patient)
+            </li>
+            <li>
+              <span class="badge">Lab Ops</span>
+              Keep senior design workspace safe, stocked, and equipment reliable
+            </li>
+          </ul>
+
+          <div class="panel__links">
+            <a class="chip" href="#projects">See projects →</a>
+            <a class="chip" href="#contact">Reach out →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects (case-study style cards) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Projects</h2>
+            <p class="muted">Card-based overview. Add “Case Study” pages when ready.</p>
+          </div>
+
+          <div class="controls">
+            <input id="searchInput" class="input" type="search" placeholder="Search projects (e.g., MATLAB, assistive, lab)..." />
+            <div class="filters" role="group" aria-label="Project filters">
+              <button class="pill is-active" data-filter="all">All</button>
+              <button class="pill" data-filter="hardware">Hardware</button>
+              <button class="pill" data-filter="simulation">Simulation</button>
+              <button class="pill" data-filter="operations">Operations</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid" id="projectGrid">
+          <article class="card" data-tags="simulation" data-title="Cellular Potts Model (MATLAB) — Convergent Extension">
+            <div class="card__top">
+              <h3>Cellular Potts Model (MATLAB)</h3>
+              <span class="tag">Simulation</span>
+              <span class="tag">Research</span>
+            </div>
+            <p class="muted">Tissue Morpho & Mechanics Lab — Undergraduate Research</p>
+            <ul class="bullets">
+              <li><b>Built:</b> CPM simulation to model convergent extension</li>
+              <li><b>Tools:</b> MATLAB</li>
+            </ul>
+            <div class="card__bottom">
+              <a class="link" href="#">Case Study</a>
+              <a class="link" href="#">Repo</a>
+              <a class="link" href="#">Results</a>
+            </div>
+          </article>
+
+          <article class="card" data-tags="hardware" data-title="E-Tricycle Assistive Technology Conversion">
+            <div class="card__top">
+              <h3>E-Tricycle Assistive Technology</h3>
+              <span class="tag">Hardware</span>
+              <span class="tag">Assistive</span>
+            </div>
+            <p class="muted">Volunteers for Medical Engineering — Assistive Technology Developer</p>
+            <ul class="bullets">
+              <li><b>Goal:</b> convert a standard tricycle into an electronic tricycle</li>
+              <li><b>Approach:</b> integrate mechanical + electronic assistive features for reliable transport</li>
+            </ul>
+            <div class="card__bottom">
+              <a class="link" href="#">System Diagram</a>
+              <a class="link" href="#">Build Log</a>
+              <a class="link" href="#">Demo</a>
+            </div>
+          </article>
+
+          <article class="card" data-tags="operations" data-title="Senior Design Lab Support — Inventory + Equipment Reliability">
+            <div class="card__top">
+              <h3>Senior Design Lab Support</h3>
+              <span class="tag">Operations</span>
+              <span class="tag">Safety</span>
+            </div>
+            <p class="muted">Mechanical Engineering Senior Design Lab Support Coordinator</p>
+            <ul class="bullets">
+              <li><b>Owned:</b> safe/efficient workspace operations + inventory management</li>
+              <li><b>Ensured:</b> lab systems remain operational and mechanically reliable</li>
+            </ul>
+            <div class="card__bottom">
+              <a class="link" href="#">Process Notes</a>
+              <a class="link" href="#">Tooling</a>
+              <a class="link" href="#">Impact</a>
+            </div>
+          </article>
+
+          <article class="card" data-tags="operations hardware" data-title="Facilities & Outdoor Maintenance — +30% Equipment Availability">
+            <div class="card__top">
+              <h3>Facilities & Outdoor Maintenance</h3>
+              <span class="tag">Operations</span>
+              <span class="tag">Maintenance</span>
+            </div>
+            <p class="muted">Kebler Corner RV Campground</p>
+            <ul class="bullets">
+              <li><b>Repairs:</b> weed whackers, lawnmowers, utility vehicles, Kubota M62 tractor</li>
+              <li><b>Result:</b> increased equipment availability by <b>30%</b> through proactive maintenance</li>
+            </ul>
+            <div class="card__bottom">
+              <a class="link" href="#">Highlights</a>
+              <a class="link" href="#">Before/After</a>
+              <a class="link" href="#">Lessons</a>
+            </div>
+          </article>
+
+          <article class="card" data-tags="operations" data-title="Math Tutoring — +200% Test Scores, +60% Speed">
+            <div class="card__top">
+              <h3>Henderson-Hopkins Tutor</h3>
+              <span class="tag">Mentorship</span>
+              <span class="tag">Impact</span>
+            </div>
+            <p class="muted">Johns Hopkins University — Henderson Hopkins Elementary</p>
+            <ul class="bullets">
+              <li><b>Result:</b> improved student test scores up to <b>200%</b>; increased problem-solving speed by <b>60%</b></li>
+              <li><b>Method:</b> tailored mini-lessons + Khan Academy progress tracking</li>
+            </ul>
+            <div class="card__bottom">
+              <a class="link" href="#">What I Learned</a>
+              <a class="link" href="#">Teaching Notes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Experience</h2>
+            <p class="muted">Straight from LinkedIn, rewritten to be portfolio-scannable.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="card__top">
+              <h3>Undergraduate Researcher — Tissue Morpho & Mechanics Lab</h3>
+              <span class="tag">May 2024 – Present</span>
+            </div>
+            <p class="muted">Johns Hopkins Whiting School of Engineering • Baltimore, MD</p>
+            <ul class="bullets">
+              <li>Programming a Cellular Potts Model using MATLAB to simulate convergent extension.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>Mechanical Engineering Senior Design Lab Support Coordinator</h3>
+              <span class="tag">May 2024 – Present</span>
+            </div>
+            <p class="muted">Johns Hopkins Whiting School of Engineering • Baltimore, MD</p>
+            <ul class="bullets">
+              <li>Ensure seamless operation of the engineering workspace so teams can collaborate efficiently.</li>
+              <li>Maintain safe, optimal lab conditions; manage inventory; coordinate ordering/delivery.</li>
+              <li>Uphold mechanical integrity of lab systems so equipment remains operational and reliable.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>Assistive Technology Developer</h3>
+              <span class="tag">Oct 2024 – Present</span>
+            </div>
+            <p class="muted">Volunteers for Medical Engineering at Johns Hopkins University • Baltimore, MD</p>
+            <ul class="bullets">
+              <li>Developing an electronic tricycle by integrating mechanical + electronic assistive features for a patient with cerebral palsy.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>Facilities and Outdoor Maintenance</h3>
+              <span class="tag">May 2023 – Aug 2023</span>
+            </div>
+            <p class="muted">Kebler Corner • Somerset, CO</p>
+            <ul class="bullets">
+              <li>Maintained functionality/safety; repaired essential equipment and supported front-desk ops.</li>
+              <li><b>Impact:</b> increased equipment availability by 30% through repairs + proactive maintenance.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <h3>Henderson Hopkins Elementary School Tutor</h3>
+              <span class="tag">Sep 2022 – Apr 2023</span>
+            </div>
+            <p class="muted">The Johns Hopkins University • Baltimore, MD</p>
+            <ul class="bullets">
+              <li>Customized mini-lessons and used Khan Academy to track progress.</li>
+              <li><b>Impact:</b> test scores up to 200%, speed up 60%, improved engagement.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Education</h2>
+            <p class="muted">Johns Hopkins Whiting School of Engineering.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--skills">
+          <div class="card">
+            <h3>B.S. Computer Science</h3>
+            <p class="muted">Jan 2025 – May 2027 • Johns Hopkins Whiting School of Engineering</p>
+          </div>
+
+          <div class="card">
+            <h3>B.S. Mechanical Engineering</h3>
+            <p class="muted">Expected May 2026 • Johns Hopkins Whiting School of Engineering</p>
+          </div>
+
+          <div class="card">
+            <h3>Honors</h3>
+            <p class="muted">Dean’s List</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Skills</h2>
+            <p class="muted">Top skills + languages from LinkedIn.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--skills">
+          <div class="card">
+            <h3>Top Skills</h3>
+            <p class="muted">From LinkedIn</p>
+            <div class="tags">
+              <span>Medical Equipment</span>
+              <span>Mechanical Engineering</span>
+              <span>Engineering Design</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Languages</h3>
+            <p class="muted">Communication</p>
+            <div class="tags">
+              <span>English (Native/Bilingual)</span>
+              <span>Spanish (Professional)</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Focus</h3>
+            <p class="muted">Where I’m aiming</p>
+            <div class="tags">
+              <span>Biotech / Medical Devices</span>
+              <span>Assistive Tech</span>
+              <span>Simulation + Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>About</h2>
+            <p class="muted">Directly based on your LinkedIn summary.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <p>
+            Committed, driven, and emerging mechanical engineer from western Colorado. I originally pursued medicine,
+            but my love for repairing household items and designing systems led me to mechanical engineering with
+            a focus on biotech/medical devices—while staying open to the many career paths this major offers.
+          </p>
+          <p>
+            I’m involved in Volunteers for Medical Engineering and the Tissue Morpho & Mechanics Lab, where I work with
+            teams to design and develop devices for those in need and contribute to advances in medical research.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Contact</h2>
+            <p class="muted">Fastest way to reach me.</p>
+          </div>
+        </div>
+
+        <div class="card contact">
+          <a class="btn" href="mailto:malejandrogarcia34@gmail.com">Email me</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/alej-garci94/" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- Replace with your GitHub -->
+          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+        </div>
+
+        <footer class="footer muted">
+          © <span id="year"></span> Alejandro Garcia — Built with HTML/CSS.
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
